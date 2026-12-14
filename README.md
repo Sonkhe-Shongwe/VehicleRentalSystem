@@ -13,9 +13,9 @@ Manage fleet availability, create bookings and oversee rental operations in a si
 | Area | Capabilities |
 |---|---|
 | Overview | Fleet readiness, overdue contracts, active bookings and booked-value summaries |
-| Vehicles | Searchable 131-vehicle sample catalogue, gallery and table views, vehicle inspector |
+| Vehicles | Searchable 131-vehicle catalogue, gallery and table views, vehicle inspector |
 | Rentals | Validated quotes, duplicate-booking prevention, booking confirmation, returns and contract history |
-| Persistent sample workspace | Customer profiles, reservations, inspections, extensions, maintenance, fleet management |
+| Persistent workspace | Customer profiles, reservations, inspections, extensions, maintenance, fleet management |
 | Reporting | Filtered operational summaries, CSV export, saved preferences and backup/restore-candidate workflows |
 
 ## Explore the interface
@@ -45,11 +45,11 @@ Verified application source: [35ff3e7](https://github.com/Sonkhe-Shongwe/RentalS
 
 Clone the [verified source repository](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/tree/3c713df8a1767fe168ea0adcac0a0957601f0aeb) and check out commit `3c713df`, open the root CMakeLists.txt in Qt Creator and select the 64-bit Qt 6 desktop kit, preset `rental-studio-local` and target `rental_studio_qtquick_spike`. See the [build guide](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/README.md#build-from-source) for required Qt components.
 
-Search C001, choose the Toyota Corolla, book for three days, preview the quote, confirm with fictional customer details, then return the contract in Rentals and verify availability. Ordinary launch resets sample changes on exit; launch with `--persistent-sqlite-demo` for the separate persistent sample workspace.
+Search C001, choose the Toyota Corolla, book for three days, preview the quote, confirm with sample customer details, then return the contract in Rentals and verify availability. Ordinary launch resets changes on exit. Launch with `--persistent-sqlite-demo` to retain records in a separate local workspace.
 
 ## Scope and licensing
 
-This is a local portfolio application with fictional records, not a commercial rental service. No live payment collection or real customer imports. Booked value represents contractual commitments, not payments. Vehicle photographs are model references, not actual fleet units. The video is an ordered native capture montage, not real-time performance footage.
+The desktop application uses sample data for demonstration. It does not process live payments or import real customer records. Booked value represents contractual commitments, not payments. Vehicle photographs are model references, not actual fleet units. The video is an ordered montage of native application captures.
 
 Original owner-controlled code is MIT-licensed. [Licence](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/LICENSE) · [Third-party notices](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/THIRD_PARTY_NOTICES.md) · [Asset credits](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/docs/ASSET_CREDITS.md). This is a source-and-media portfolio release; the verified Windows executable is retained locally and is not distributed publicly.
 

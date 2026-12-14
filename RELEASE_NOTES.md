@@ -5,9 +5,9 @@
 ## Highlights
 
 - Native Royal Graphite interface with Overview, Vehicles and Rentals workspaces.
-- 131-vehicle fictional catalogue with 70 reference-image assets.
+- 131-vehicle catalogue with 70 reference-image assets.
 - End-to-end quotation, booking, cancellation, return and contract-history workflows.
-- Separate persistent SQLite sample workspace, expanded operational workflows, reporting and recovery commands.
+- Separate persistent SQLite workspace, expanded operational workflows, reporting and recovery commands.
 - Adaptive navigation, keyboard interaction and reduced-motion handling.
 
 ## Verified baseline
@@ -18,6 +18,6 @@ The four native screenshots and 27-second H.264 montage are reproduced from the 
 
 ## Known limitations
 
-Fictional records only, normal launch resets on exit, persistent SQLite mode is explicit. Booked values are not collected payments. No independent clean offline Windows or high-DPI certification. Optional Firebird, Mimer, Oracle and PostgreSQL driver clients are not bundled or demonstrated. No claim of full third-party binary redistribution clearance; the verified executable remains local. The executable and runtime package are retained locally. This publication covers the source links, screenshots, demonstration and documentation only.
+Demonstration data only. Normal launch resets changes on exit; persistent SQLite mode is selected explicitly. Booked values are not collected payments. No independent clean offline Windows or high-DPI certification. Optional Firebird, Mimer, Oracle and PostgreSQL driver clients are not bundled or demonstrated. The verified executable and runtime package remain local; this release provides source links, screenshots, demonstration and documentation. Binary redistribution compliance is outside the release scope.
 
 [Showcase README](README.md) · [Original-code MIT licence](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/LICENSE) · [Third-party notices](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/THIRD_PARTY_NOTICES.md) · [Asset credits](https://github.com/Sonkhe-Shongwe/RentalStudio-Development/blob/3c713df8a1767fe168ea0adcac0a0957601f0aeb/docs/ASSET_CREDITS.md)
